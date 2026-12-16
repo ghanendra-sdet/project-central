@@ -3,7 +3,7 @@
 ## Career Summary
 
 - **Name:** Ghanendra Yadav
-- **Role:** Software Test Engineer | QA Automation | AI-Driven Testing
+- **Role:** Senior SDET | QA Automation | AI-Driven Testing
 - **Experience:** 8.1+ Years
 - **Domains:** Fintech, Healthcare, Travel, HRMS, LMS
 
